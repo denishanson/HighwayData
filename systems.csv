@@ -78,7 +78,15 @@ chea;CHE;Switzerland Autobahnen / Autoroutes;TMblue;1;active
 chesf;CHE;Switzerland Select Named Freeways;TMteal;2;active
 cheh;CHE;Switzerland Hauptstrassen;TMlightsalmon;4;active
 chegts;CHE;Switzerland Grand Tour of Switzerland;TMbrown;5;active
+chng;CHN;China National Expressways;TMblue;1;active
+chnbjs;CHN;Beijing Provincial Expressways;TMyellow;2;active
+chntjs;CHN;Tianjin Provincial Expressways;TMyellow;2;active
+chnhis;CHN;Hainan Provincial Expressways;TMyellow;2;active
+chnjls;CHN;Jilin Provincial Expressways;TMyellow;2;active
 chnshs;CHN;Shanghai Provincial Expressways;TMyellow;2;active
+chnxzs;CHN;Tibet Provincial Expressways;TMyellow;2;active
+chnnxs;CHN;Ningxia Provincial Expressways;TMyellow;2;active
+chnjjjs;CHN;Beijing-Tianjin-Hebei Inter-provincial Expressways;TMgreen;2;active
 cism;ASI;Central Asian Magistral;TMlightsalmon;4;active
 cisa;ASI;Central Asian doroga nacional'nogo znacenija;TMlightsalmon;4;active
 cmra;CMR;Cameroon Autoroutes;TMblue;1;active
@@ -178,8 +186,15 @@ fraarad73;FRA;Savoie Routes Départementales;TMyellow;5;active
 fraarad74;FRA;Haute-Savoie Routes Départementales;TMyellow;5;active
 frabfcd21;FRA;Côte-d’Or Routes Départementales;TMyellow;5;active
 frabfcm21;FRA;Dijon Métropole Routes Métropolitaines;TMyellow;5;active
+frabfcd25;FRA;Doubs Routes Départementales;TMyellow;5;active
+frabfcd39;FRA;Jura Routes Départementales;TMyellow;5;active
+frabfcd58;FRA;Nièvre Routes Départementales;TMyellow;5;active
+frabfcd70;FRA;Haute-Saône Routes Départementales;TMyellow;5;active
+frabfcd71;FRA;Saône-et-Loire Routes Départementales;TMyellow;5;active
+frabfcd89;FRA;Yonne Routes Départementales;TMyellow;5;active
 frabfcd90;FRA;Territoire de Belfort Routes Départementales;TMyellow;5;active
 frabred22;FRA;Côtes-d’Armor Routes Départementales;TMyellow;5;active
+frabred29d;FRA;Brest Métropole Routes Métropolitaines;TMyellow;5;active
 frabred56;FRA;Morbihan Routes Départementales;TMyellow;5;active
 fracord;FRA;Corsica Routes Départementales;TMyellow;5;active
 fracvld18;FRA;Cher Routes Départementales;TMyellow;5;active
@@ -188,6 +203,7 @@ fracvld36;FRA;Indre Routes Départementales;TMyellow;5;active
 fracvld37;FRA;Indre-et-Loire Routes Départementales;TMyellow;5;active
 fracvlm37;FRA;Tours Métropole Val de Loire Routes Métropolitaines;TMyellow;5;active
 fracvld41;FRA;Loir-et-Cher Routes Départementales;TMyellow;5;active
+fracvld45;FRA;Loiret Routes Départementales;TMyellow;5;active
 fracvld45d;FRA;Orléans Métropole Routes Métropolitaines;TMyellow;5;active
 fragesd08;FRA;Ardennes Routes Départementales;TMyellow;5;active
 fragesd10;FRA;Aube Routes Départementales;TMyellow;5;active
@@ -230,6 +246,7 @@ franord14;FRA;Calvados Routes Départementales;TMyellow;5;active
 franord27;FRA;Eure Routes Départementales;TMyellow;5;active
 franord50;FRA;Manche Routes Départementales;TMyellow;5;active
 franord61;FRA;Orne Routes Départementales;TMyellow;5;active
+franord76m;FRA;Métropole Rouen Normandie Routes Métropolitaines;TMyellow;5;active
 fraoccd09;FRA;Ariège Routes Départementales;TMyellow;5;active
 fraoccd11;FRA;Aude Routes Départementales;TMyellow;5;active
 fraoccd12;FRA;Aveyron Routes Départementales;TMyellow;5;active
@@ -258,7 +275,7 @@ frapdld49;FRA;Maine-et-Loire Routes Départementales;TMyellow;5;active
 frapdld53;FRA;Mayenne Routes Départementales;TMyellow;5;active
 frapdld72;FRA;Sarthe Routes Départementales;TMyellow;5;active
 frapdld85;FRA;Vendée Routes Départementales;TMyellow;5;active
-glpd;FRA;Guadaloupe Routes Départementales;TMyellow;5;active
+glpd;FRA;Guadeloupe Routes Départementales;TMyellow;5;active
 mytd;FRA;Mayotte Routes Départementales;TMyellow;5;active
 reud;FRA;Reunion Routes Départementales;TMyellow;5;active
 gbnm;GBR;Great Britain Motorways;TMblue;1;active
@@ -333,7 +350,7 @@ mexed;MEX;Mexico State Expressways;TMteal;3;active
 mltt;MLT;Malta Arterial Roads;TMlightsalmon;4;active
 mkdap;MKD;North Macedonia Avtopatishta;TMblue;1;active
 mkda;MKD;North Macedonia Magistrale;TMlightsalmon;4;active
-mkdr;MKD;North Macedonia Regional Roads;TMyellow;4;active
+mkdr;MKD;North Macedonia Regional Roads;TMyellow;5;active
 mnea;MNE;Montenegro Autoput;TMblue;1;active
 mnem;MNE;Montenegro Magistralni Put;TMlightsalmon;4;active
 mner;MNE;Montenegro Regionalni Put;TMyellow;5;active
@@ -373,7 +390,7 @@ rksr;RKS;Kosovo Autoudhë;TMblue;1;active
 rksn;RKS;Kosovo Rrugë Nacionale;TMlightsalmon;4;active
 rksrr;RKS;Kosovo Rrugët Regjionalë;TMyellow;5;active
 roua;ROU;Romania Autostradă;TMblue;1;active
-roudex;ROU;Romania Romania Drumuri Expres;TMteal;2;active
+roudex;ROU;Romania Drumuri Expres;TMteal;2;active
 roudn;ROU;Romania Drumuri Naţionale;TMlightsalmon;4;active
 roudj;ROU;Romania Drumuri Județene;TMyellow;5;active
 russf;RUS;Russia Select Named Freeways;TMteal;2;active
@@ -396,7 +413,7 @@ svnh;SVN;Slovenia Hitra Cesta;TMteal;2;active
 svng;SVN;Slovenia Glavne Ceste;TMlightsalmon;4;active
 svnr;SVN;Slovenia Regionalna Ceste;TMyellow;5;active
 swemot;SWE;Sweden Motorvägar;TMblue;1;active
-swesf;CHE;Sweden Select Named Freeways;TMteal;2;active
+swesf;SWE;Sweden Select Named Freeways;TMteal;2;active
 swer;SWE;Sweden Riksvägar;TMlightsalmon;4;active
 swel;SWE;Sweden Primära Länsvägar;TMyellow;5;active
 tjkrb;TJK;Tajikistan Rohi Baynalmilali;TMlightsalmon;4;active
@@ -518,23 +535,15 @@ cannl;CAN;Newfoundland and Labrador Provincial Highways;TMpurple;4;preview
 canons;CAN;Ontario Secondary Highways;TMyellow;5;preview
 chlrn;CHL;Chile Rutas Nacionales;TMred;2;preview
 chlsf;CHL;Chile Select Freeways;TMteal;3;preview
-chng;CHN;China National Expressways;TMblue;1;preview
 chngp;CHN;China National Expressways (Preview);TMblue;1;preview
 chnah;CHN;China UNESCAP Asian Highways;TMred;3;preview
 chnsf;CHN;China Select Freeways;TMyellow;2;preview
 chnahs;CHN;Anhui Provincial Expressways;TMyellow;2;preview
-chnbjs;CHN;Beijing Provincial Expressways;TMyellow;2;active
-chntjs;CHN;Tianjin Provincial Expressways;TMyellow;2;active
-chngds;CHN;Guangdong Provincial Expressways;TMyellow;2;preview
-chnhis;CHN;Hainan Provincial Expressways;TMyellow;2;active
 chnhls;CHN;Heilongjiang Provincial Expressways;TMyellow;2;preview
-chnjls;CHN;Jilin Provincial Expressways;TMyellow;2;active
+chngds;CHN;Guangdong Provincial Expressways;TMyellow;2;preview
 chnlns;CHN;Liaoning Provincial Expressways;TMyellow;2;preview
-chnxzs;CHN;Tibet Provincial Expressways;TMyellow;2;active
-chnnxs;CHN;Ningxia Provincial Expressways;TMyellow;2;active
 chnhes;CHN;Hebei Provincial Expressways;TMyellow;2;preview
 chnqhs;CHN;Qinghai Provincial Expressways;TMyellow;2;preview
-chnjjjs;CHN;Beijing-Tianjin-Hebei Inter-provincial Expressways;TMgreen;2;active
 cogn;COG;Congo Routes Nationales;TMgreen;4;preview
 colrn;COL;Colombia Red Vial Nacional;TMred;2;preview
 colsf;COL;Colombia Select Freeways;TMteal;3;preview
@@ -548,19 +557,10 @@ fintr;FIN;Finland Select Tourist and Scenic Routes;TMbrown;5;preview
 fratr;FRA;France Select Tourist and Scenic Routes;TMbrown;5;preview
 fraarad38;FRA;Isère Routes Départementales;TMyellow;5;preview
 fraarad38m;FRA;Grenoble-Alpes Métropole Routes Métropolitaines;TMyellow;5;preview
-frabfcd25;FRA;Doubs Routes Départementales;TMyellow;5;preview
-frabfcd39;FRA;Jura Routes Départementales;TMyellow;5;preview
-frabfcd58;FRA;Nièvre Routes Départementales;TMyellow;5;preview
-frabfcd70;FRA;Haute-Saône Routes Départementales;TMyellow;5;preview
-frabfcd71;FRA;Saône-et-Loire Routes Départementales;TMyellow;5;preview
-frabfcd89;FRA;Yonne Routes Départementales;TMyellow;5;preview
 frabred29;FRA;Finistère Routes Départementales;TMyellow;5;preview
-frabred29d;FRA;Brest Métropole Routes Métropolitaines;TMyellow;5;preview
 frabred35;FRA;Ille-et-Vilaine Routes Départementales;TMyellow;5;preview
 frabred35m;FRA;Rennes Métropole Routes Métropolitaines;TMyellow;5;preview
-fracvld45;FRA;Loiret Routes Départementales;TMyellow;5;preview
 franord76;FRA;Seine-Maritime Routes Départementales;TMyellow;5;preview
-franord76m;FRA;Métropole Rouen Normandie Routes Métropolitaines;TMyellow;5;preview
 gufd;FRA;French Guiana Routes Départementales;TMyellow;5;preview
 gbrtrl;GBR;United Kingdom Trails;TMbrown;5;preview
 gbrtr;GBR;United Kingdom Select Tourist and Scenic Routes;TMbrown;5;preview
